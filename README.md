@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>Full Stack Development</strong> &nbsp;|&nbsp; <strong>FinTech & Web3</strong> &nbsp;|&nbsp; <strong>AI & Automation</strong>
+  <strong>FinTech & Digital Assets</strong> &nbsp;|&nbsp; <strong>AI-Powered Products</strong> &nbsp;|&nbsp; <strong>Full Stack & SaaS Engineering</strong>
 </p>
 
 <p align="center">
@@ -26,75 +26,114 @@
 
 ## About Me
 
-I'm a Full Stack Engineer with **12+ years of experience** building, maintaining, and delivering web applications, SaaS products, business platforms, and digital solutions.
+I'm a **Full Stack Engineer and technology lead with 12+ years of experience** designing, building, and operating web applications, SaaS products, financial platforms, learning systems, and business software.
 
-I currently work across **IT leadership and hands-on software engineering**, combining technical planning and product ownership with day-to-day development. I enjoy working end to end — from understanding requirements and designing system architecture to building APIs and interfaces, integrating services, deploying applications, and supporting them in production.
+I combine hands-on engineering with technical leadership: translating product requirements into architecture, building frontend and backend systems, integrating external services, managing infrastructure, and supporting applications in production.
 
-My work spans modern JavaScript applications, financial technology, blockchain integrations, AI-powered tools, workflow automation, and content-management platforms.
+My recent work has a strong focus on **fintech engineering, digital-asset infrastructure, AI-enabled platforms, enterprise learning systems, and workflow automation**.
 
-## What I Work On
+## Featured Work
 
-- **Full Stack Applications:** Responsive web applications, SaaS platforms, dashboards, REST APIs, backend services, authentication, and database design.
-- **FinTech & Digital Assets:** Wallet integrations, ledger foundations, crypto deposit and withdrawal flows, transaction workflows, fees, quotes, and trading-related systems.
-- **Web3 & Blockchain:** Blockchain integrations, smart contracts, dApps, NFTs, and IPFS-based storage.
-- **AI & Automation:** LLM integrations, AI-powered application features, model/provider workflows, browser automation, and productivity tooling.
-- **CMS & E-commerce:** WordPress, Joomla, WooCommerce, LMS platforms, custom plugins, and third-party integrations.
-- **Technical Leadership:** System planning, architecture decisions, project coordination, infrastructure, deployment, and ongoing technical ownership.
+### FinTech & Digital-Asset Platform
+Working on a full-stack crypto/fintech platform with a focus on reliable financial infrastructure and transaction lifecycles.
 
-## Technology Stack
+- Next.js, React, TypeScript, NestJS, Node.js
+- PostgreSQL, Prisma ORM, Redis, BullMQ and monorepo tooling
+- Wallet provider integrations, custodial wallet workflows and blockchain deposit-address management
+- Ledger foundations, transaction states, reconciliation-oriented flows and auditability
+- Crypto deposits and withdrawals, confirmation workers and webhook processing
+- Fiat payment integrations, asset pricing, quotes, fees and withdrawal policies
+- Trading workflows, liquidity-provider integration scaffolding and order execution services
+- Docker, PM2, managed infrastructure, deployment pipelines, linting, type-checking and automated tests
 
-**Frontend**
-<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111?style=flat-square&logo=next.js&logoColor=fff)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=fff)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=fff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
+### AI-Enabled Learning Management System
+Building and evolving enterprise LMS solutions, including work for BSacademy and the ongoing Digimo Academy LMS platform.
 
-**Backend & Databases**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Express](https://img.shields.io/badge/Express-444?style=flat-square&logo=express&logoColor=fff)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=fff)
-![REST APIs](https://img.shields.io/badge/REST_APIs-445?style=flat-square)
+- Multi-role learning environments for administrators, teachers, learners and corporate clients
+- Multi-school / multi-brand architecture and role-based access control
+- Course, curriculum, syllabus, lesson, homework, quiz and examination management
+- AI-assisted learning workflows, question generation and content-authoring support
+- Teacher workspaces, learner progress, assessment and course delivery
+- Next.js, React, TypeScript, Tailwind CSS and PostgreSQL
+- Relational data modelling, performance optimization, caching and cloud file storage
 
-**Blockchain, AI & Automation**
-<br/>
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=fff)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=fff)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=111)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=fff)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=fff)
-![OpenAI](https://img.shields.io/badge/LLM_Integrations-412991?style=flat-square&logo=openai&logoColor=fff)
+### AI Shop Assistant
+Developing an AI-powered commerce assistant with conversational experiences and business integrations.
 
-**CMS, DevOps & Infrastructure**
-<br/>
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=fff)
-![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=flat-square&logo=joomla&logoColor=fff)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=fff)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=fff)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=fff)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=fff)
+- AI-assisted product discovery and customer support workflows
+- Facebook Messenger integration
+- Configurable bot behaviour and business settings
+- Backend APIs, integration workflows and content automation
+
+### AI & Workflow Automation
+Building practical automation tools that combine browser automation, APIs, desktop workflows and LLM capabilities.
+
+- Python and Playwright automation
+- LLM and Gemini integrations
+- Structured extraction, task automation and reusable workflows
+- Desktop tooling and automation-oriented user interfaces
+
+### IPTV Platform
+Developing a modern IPTV channel and media platform with a focus on reliable playback and content discovery.
+
+- Next.js App Router, React, TypeScript and Tailwind CSS
+- MongoDB and channel metadata management
+- HLS, MPEG-DASH, Shaka Player, hls.js and MPEG-TS playback support
+- Admin tools, media integrations and technical SEO
+
+[View IPTV platform repository](https://github.com/muarju/fifatv)
+
+### Crypto Community Platform
+A community-oriented application built around real-time interaction and crypto-focused audiences.
+
+- React and Node.js application development
+- API integration and community-oriented workflows
+- Real-time communication foundations
+
+[View Crypto Community repository](https://github.com/muarju/socketsme)
+
+### Customer Feedback SaaS
+A SaaS concept for businesses to collect customer feedback through QR-code-driven experiences.
+
+- Business registration and account-based workflows
+- QR code generation for business-specific feedback pages
+- Custom feedback forms and customer submission flows
+- Backend APIs and frontend application architecture
+
+### WordPress & CMS Engineering
+Building and extending content-management platforms for business and publishing workflows.
+
+- Custom WordPress plugins, including an article-management/publishing plugin
+- WordPress, WooCommerce, Elementor, ACF and PHP
+- Joomla development, upgrades, maintenance and integrations
+- LMS, e-commerce and third-party API integrations
+
+---
+
+## Core Engineering Skills
+
+| Area | Technologies & capabilities |
+|---|---|
+| Frontend | React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Native, Tailwind CSS, Bootstrap, HTML5, CSS3, Sass |
+| Backend | Node.js, NestJS, Express.js, REST APIs, authentication, webhooks, background workers, microservices |
+| Databases & data | PostgreSQL, MongoDB, Prisma, Mongoose, SQL Server, Redis, data modelling, migrations, query optimization |
+| FinTech | Double-entry ledger concepts, wallet integrations, custodial wallet providers, deposits, withdrawals, transaction processing, pricing, quotes, fees, reconciliation |
+| Blockchain & Web3 | Ethereum, Solana, smart contracts, Solidity, dApps, NFTs, IPFS, Tatum, blockchain event monitoring |
+| AI & automation | LLM integrations, Google Gemini, OpenAI APIs, prompt workflows, AI-assisted content and assessments, Python, Playwright |
+| CMS & commerce | WordPress, custom plugins, PHP, WooCommerce, Joomla, Elementor, ACF, Tutor LMS |
+| Infrastructure | AWS, Docker, Nginx, PM2, CI/CD, GitHub Actions, Vercel, Linux server administration |
+| Engineering practices | System architecture, API design, security-minded integrations, testing, code quality, performance optimization, technical leadership |
 
 ## Current Focus
 
-- Building robust financial and digital-asset application infrastructure.
-- Developing modern full stack applications and scalable API services.
-- Exploring practical AI integrations, LLM-powered workflows, and automation.
-- Improving deployment pipelines, application reliability, and maintainable architecture.
+- Designing reliable fintech systems, ledger workflows and digital-asset transaction infrastructure.
+- Building AI-enabled learning and business platforms.
+- Developing useful LLM-powered products and browser / workflow automation.
+- Improving backend scalability, database performance, security and production reliability.
 
 ## Let's Connect
 
-I'm always interested in meaningful engineering challenges, collaboration, and opportunities to build useful products.
+I'm interested in meaningful engineering challenges, product collaboration, and opportunities to build reliable software that solves real problems.
 
 <p>
   <a href="https://www.linkedin.com/in/muarju/">LinkedIn</a>
