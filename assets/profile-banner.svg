@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract technology network banner</title>
+  <desc id="desc">A dark navy technical banner with connected modules, network nodes and subtle teal light.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1728"/>
+      <stop offset="1" stop-color="#101d2d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#57e0d0"/>
+      <stop offset="1" stop-color="#4c8cff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#28c9bd" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#28c9bd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9bb6d3" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <ellipse cx="955" cy="170" rx="360" ry="260" fill="url(#glow)"/>
+  <path d="M0 292 C220 248 340 350 555 294 S930 220 1200 284" fill="none" stroke="#4bd8ca" stroke-opacity=".12" stroke-width="1.5"/>
+  <path d="M0 315 C240 270 355 365 590 318 S950 250 1200 310" fill="none" stroke="#699fff" stroke-opacity=".10" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".58" stroke-width="2">
+    <path d="M690 105H790V155H875"/>
+    <path d="M790 155V245H920"/>
+    <path d="M875 155H1022V105H1105"/>
+    <path d="M920 245H1030V290H1130"/>
+    <path d="M1022 105V55H1080"/>
+    <path d="M875 155V205H1000"/>
+    <path d="M690 105V205H770"/>
+  </g>
+  <g fill="#0c1a2b" stroke="#5bd9d0" stroke-opacity=".78" stroke-width="1.5">
+    <rect x="630" y="75" width="120" height="60" rx="12"/>
+    <rect x="825" y="125" width="112" height="60" rx="12"/>
+    <rect x="865" y="215" width="110" height="58" rx="12"/>
+    <rect x="1045" y="75" width="105" height="60" rx="12"/>
+    <rect x="1075" y="265" width="100" height="52" rx="12"/>
+  </g>
+  <g fill="#d9e8f7" fill-opacity=".92">
+    <rect x="650" y="94" width="34" height="5" rx="2.5"/>
+    <rect x="650" y="106" width="72" height="4" rx="2"/>
+    <rect x="650" y="117" width="52" height="4" rx="2"/>
+    <rect x="844" y="145" width="54" height="5" rx="2.5"/>
+    <rect x="844" y="157" width="72" height="4" rx="2"/>
+    <rect x="884" y="235" width="50" height="5" rx="2.5"/>
+    <rect x="884" y="247" width="70" height="4" rx="2"/>
+    <rect x="1063" y="95" width="66" height="5" rx="2.5"/>
+    <rect x="1063" y="107" width="48" height="4" rx="2"/>
+    <rect x="1092" y="284" width="62" height="5" rx="2.5"/>
+    <rect x="1092" y="296" width="42" height="4" rx="2"/>
+  </g>
+  <g fill="#65e0d4" stroke="#07111f" stroke-width="5">
+    <circle cx="790" cy="155" r="7"/>
+    <circle cx="875" cy="155" r="7"/>
+    <circle cx="920" cy="245" r="7"/>
+    <circle cx="1022" cy="105" r="7"/>
+    <circle cx="1030" cy="290" r="7"/>
+    <circle cx="690" cy="105" r="7"/>
+  </g>
+  <g fill="none" stroke="#8da9c9" stroke-opacity=".2">
+    <circle cx="112" cy="85" r="34"/>
+    <circle cx="112" cy="85" r="50"/>
+    <circle cx="112" cy="85" r="66"/>
+    <path d="M112 19V151M46 85H178M65 38L159 132M65 132L159 38"/>
+  </g>
+  <g fill="#55d8cd" fill-opacity=".75">
+    <circle cx="112" cy="85" r="4"/>
+    <circle cx="46" cy="85" r="3"/>
+    <circle cx="178" cy="85" r="3"/>
+    <circle cx="112" cy="19" r="3"/>
+    <circle cx="112" cy="151" r="3"/>
+  </g>
+  <path d="M0 0H1200" stroke="#65e0d4" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M0 358H1200" stroke="#65e0d4" stroke-opacity=".18" stroke-width="2"/>
+</svg>
